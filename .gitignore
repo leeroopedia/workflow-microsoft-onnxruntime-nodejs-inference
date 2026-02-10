@@ -1,0 +1,8 @@
+node_modules/
+*.onnx
+!models/*.onnx
+.env
+.DS_Store
+dist/
+coverage/
+*.log

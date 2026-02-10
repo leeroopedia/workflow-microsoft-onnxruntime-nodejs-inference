@@ -1,0 +1,28 @@
+{
+  "name": "workflow-microsoft-onnxruntime-nodejs-inference",
+  "version": "1.0.0",
+  "description": "Load an ONNX model and run inference in a Node.js application using onnxruntime-node.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node scripts/run_inference.js",
+    "example:basic": "node examples/basic_matmul.js",
+    "example:image": "node examples/image_classification.js",
+    "test": "node --test tests/test_inference.js",
+    "generate-model": "node scripts/generate_test_model.js"
+  },
+  "keywords": [
+    "onnx",
+    "onnxruntime",
+    "inference",
+    "machine-learning",
+    "nodejs",
+    "ml"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "onnxruntime-node": "^1.20.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
